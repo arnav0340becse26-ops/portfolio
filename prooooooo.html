@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arnav Srivastava - Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 25px;
+        }
+
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid white;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: lightblue;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a:hover {
+            color: lightblue;
+        }
+
+        .home {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+        }
+
+        .home-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .introduction {
+            max-width: 600px;
+        }
+
+        .introduction h1 {
+            font-size: 50px;
+            margin: 10px 0;
+        }
+
+        .introduction h3 {
+            color: lightblue;
+            font-size: 22px;
+        }
+
+        .introduction p {
+            margin: 20px 0;
+        }
+
+        .profile-circle {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background-color: lightblue;
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 70px;
+            font-weight: bold;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: lightblue;
+            color: black;
+            padding: 12px 22px;
+            margin-right: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: white;
+        }
+
+        section:not(.home) {
+            padding: 70px 0;
+            border-top: 1px solid white;
+        }
+
+        .heading {
+            color: lightblue;
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin-bottom: 15px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .project {
+            border: 1px solid white;
+            padding: 25px;
+            border-radius: 5px;
+        }
+
+        .project:hover {
+            border-color: lightblue;
+        }
+
+        .project h3 {
+            margin: 12px 0;
+        }
+
+        .project p {
+            margin-bottom: 15px;
+        }
+
+        .project span,
+        .project a {
+            color: lightblue;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill-box {
+            border: 1px solid white;
+            padding: 25px;
+            border-radius: 5px;
+        }
+
+        .skill-box h3 {
+            color: lightblue;
+            margin-bottom: 15px;
+        }
+
+        .skill-box ul {
+            list-style: none;
+        }
+
+        .skill-box li {
+            padding: 5px 0;
+        }
+
+        .contact p {
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            color: lightblue;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            border-top: 1px solid white;
+        }
+
+        @media (max-width: 768px) {
+
+            .home-content {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 60px 0;
+            }
+
+            .profile-circle {
+                width: 220px;
+                height: 220px;
+                font-size: 55px;
+            }
+
+            .introduction h1 {
+                font-size: 38px;
+            }
+
+            .projects,
+            .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-content">
+
+            <a href="#home" class="logo">AS</a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="home" id="home">
+            <div class="container home-content">
+
+                <div class="introduction">
+
+                    <h3>Hello, I'm</h3>
+
+                    <h1>Arnav Srivastava</h1>
+
+                    <h3>Aspiring Software Engineer</h3>
+
+                    <p>
+                        I am a Computer Science Engineering student
+                        interested in programming, software development
+                        and technology. I enjoy learning by building
+                        practical projects and solving real-world problems.
+                    </p>
+
+                    <a href="#projects" class="button">View My Work</a>
+                    <a href="#contact" class="button">Contact Me</a>
+
+                </div>
+
+                <div class="profile-circle">
+                    AS
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container about">
+
+                <h2 class="heading">About Me</h2>
+
+                <p>
+                    I am a Computer Science Engineering student
+                    currently pursuing my undergraduate degree.
+                    I enjoy understanding how technology works
+                    and developing my programming skills through
+                    practical projects.
+                </p>
+
+                <p>
+                    My current focus is on strengthening my
+                    programming fundamentals, learning data
+                    structures and algorithms, and exploring
+                    different areas of computer science.
+                </p>
+
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+
+                <h2 class="heading">My Projects</h2>
+
+                <div class="projects">
+
+                    <div class="project">
+
+                        <span>2026 | FinTech / AI</span>
+
+                        <h3>Mule Buster</h3>
+
+                        <p>
+                            A privacy-preserving system that detects
+                            suspicious money-mule accounts by analyzing
+                            transaction patterns across simulated banks.
+                        </p>
+
+                        <span>Python | FastAPI | NetworkX | ML</span>
+
+                    </div>
+
+                    <div class="project">
+
+                        <span>2026 | Hackathon Project</span>
+
+                        <h3>EstateWatch</h3>
+
+                        <p>
+                            A software project focused on developing
+                            a practical solution through brainstorming,
+                            implementation and debugging.
+                        </p>
+
+                    </div>
+
+                    <div class="project">
+
+                        <span>2026 | Web Development</span>
+
+                        <h3>Personal Portfolio</h3>
+
+                        <p>
+                            A personal portfolio website developed
+                            using HTML and CSS to showcase my skills,
+                            projects and contact information.
+                        </p>
+
+                        <a href="https://github.com/arnav0340becse26-ops"
+                           target="_blank">
+                            View GitHub
+                        </a>
+
+                    </div>
+
+                    <div class="project">
+
+                        <span>2026 | Electronics</span>
+
+                        <h3>Electronics Experiments</h3>
+
+                        <p>
+                            Exploring electronics, circuit fundamentals
+                            and microcontrollers through practical
+                            experiments and projects.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+
+                <h2 class="heading">Skills & Technologies</h2>
+
+                <div class="skills">
+
+                    <div class="skill-box">
+
+                        <h3>Programming</h3>
+
+                        <ul>
+                            <li>C</li>
+                            <li>Python</li>
+                            <li>C++</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="skill-box">
+
+                        <h3>Web Development</h3>
+
+                        <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>Responsive Design</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="skill-box">
+
+                        <h3>Tools & Interests</h3>
+
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>Linux</li>
+                            <li>Electronics</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container contact">
+
+                <h2 class="heading">Contact Me</h2>
+
+                <p>
+                    Interested in technology, programming or
+                    collaborating on projects? Feel free to connect.
+                </p>
+
+                <a href="mailto:arnavsrivastava1231@gmail.com" class="button">
+                    Email Me
+                </a>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/arnav0340becse26-ops"
+                       target="_blank">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/arnav-srivastava-a29924431/"
+                       target="_blank">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Arnav Srivastava</p>
+    </footer>
+
+</body>
+</html>
